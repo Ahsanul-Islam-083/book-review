@@ -1,0 +1,74 @@
+[
+    {
+      "id": 1,
+      "bookName": "The Very Hungry Caterpillar",
+      "author": "Eric Carle",
+      "image": "https://i.ibb.co/G09p7VQ/4-B84-A770-C322-4245-86-AB-6-AAB42285-EF0-Img400.jpg",
+      "review": "This colorful and engaging story follows a very hungry caterpillar as he munches his way through a variety of foods.  With its beautiful illustrations and simple, repetitive text, 'The Very Hungry Caterpillar' is a delight for young children and a classic favorite for a reason!",
+      "targetAgeRange": "Toddlers (0-3 years)",
+      "category": "Picture Book",
+      "tags": ["Animals", "Counting"],
+      "publisher": "World Publishing Company",
+      "yearOfPublishing": 1969
+    },
+    {
+      "id": 2,
+      "bookName": "Corduroy",
+      "author": "Don Freeman",
+      "image": "https://i.ibb.co/smK2vJB/R-1.jpg",
+      "review": "Corduroy is a friendly bear who longs for a home.  This heartwarming tale explores themes of friendship, patience, and the power of imagination.  With its endearing characters and timeless story, 'Corduroy' has captured the hearts of children for generations.",
+      "targetAgeRange": "Preschool (3-5 years)",
+      "category": "Picture Book",
+      "tags": ["Friendship", "Bears"],
+      "publisher": "Viking Press",
+      "yearOfPublishing": 1968
+    },
+    {
+      "id": 3,
+      "bookName": "Where the Wild Things Are",
+      "author": "Maurice Sendak",
+      "image": "https://i.ibb.co/Csppch4/OIP-1.jpg",
+      "review": "Max sails away to the land of the Wild Things in this imaginative and dreamlike story.  This classic tale explores childhood emotions and the power of a child's imagination.  With its striking illustrations and evocative language, 'Where the Wild Things Are' is a beloved read for children of all ages.",
+      "targetAgeRange": "Early Readers (5-8 years)",
+      "category": "Picture Book",
+      "tags": ["Adventure", "Monsters"],
+      "publisher": "HarperCollins",
+      "yearOfPublishing": 1963
+    },
+    {
+      "id": 4,
+      "bookName": "The Paper Bag Princess",
+      "author": "Robert Munsch",
+      "image": "https://i.ibb.co/51XY1DT/R.jpg",
+      "review": "This clever and humorous story challenges traditional gender roles.  Princess Winnifred takes charge and rescues Prince Ronald from a dragon in this empowering tale.  With its catchy rhymes and unexpected twists, 'The Paper Bag Princess' is a fun and thought-provoking read for young children.",
+      "targetAgeRange": "Early Readers (5-8 years)",
+      "category": "Picture Book",
+      "tags": ["Dragons", "Fairytales"],
+      "publisher": "Annick Press",
+      "yearOfPublishing": 1980
+    },
+    {
+      "id": 5,
+      "bookName": "Charlotte's Web",
+      "author": "E.B. White",
+      "image": "https://i.ibb.co/SN0xm7d/OIP.jpg",
+      "review": "This heartwarming story tells the tale of an unlikely friendship between a pig named Wilbur and a spider named Charlotte.  Charlotte hatches a plan to save Wilbur from slaughter, showcasing the power of loyalty and friendship.  'Charlotte's Web' is a beloved classic that teaches valuable lessons about life and loss.",
+      "targetAgeRange": "Middle Grade (8-12 years)",
+      "category": "Chapter Book",
+      "tags": ["Friendship", "Animals"],
+      "publisher": "HarperCollins",
+      "yearOfPublishing": 1952
+    },
+    {
+        "id": 6,
+        "bookName": "The Mysterious Benedict Society",
+        "author": "Trenton Lee Stewart",
+        "image": "https://i.ibb.co/RTQ448j/Mysterious-Benedict-Society-Trenton-Lee-Stewart-669x1024-669x1024.jpg",
+        "review": "Four gifted children are recruited by the mysterious Mr. Benedict to embark on a secret mission. This exciting adventure story is filled with puzzles, riddles, and codes as they work to save the world from a sinister plot. 'The Mysterious Benedict Society' is a captivating read that will keep young readers guessing until the very end.",
+        "targetAgeRange": "Middle Grade (8-12 years)",
+        "category": "Chapter Book",
+        "tags": ["Adventure", "Mystery"],
+        "publisher": "Little, Brown Books for Young Readers",
+        "yearOfPublishing": 2001
+      }
+    ]

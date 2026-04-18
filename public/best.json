@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "bookName": "The Dating Playbook for Men",
+        "author": "Ethan Lane",
+        "image": "https://i.ibb.co/SwZbQws/pngwing-1.png",
+        "review": "This book delves into the complexities of modern dating for men, offering practical advice and strategies for navigating the often-confusing world of relationships. It goes beyond superficial pick-up lines and focuses on building genuine connections, effective communication, and developing emotional intelligence. Whether you're new to dating or looking to refine your approach, 'The Dating Playbook for Men' provides a comprehensive guide to attracting the right partner and fostering fulfilling relationships.",
+        "totalPages": 256,
+        "rating": 4.7,
+        "category": "Self-Help",
+        "tags": ["Dating", "Relationship"],
+        "publisher": "Stellar Publishing",
+        "yearOfPublishing": 2023
+      },
+      {
+        "id": 2,
+        "author": "Jane Doe",  
+        "bookName": "How Do You Hate Money?",
+        "image": "https://i.ibb.co/zHTXFzf/kindpng-7318921.png",
+        "review": "This thought-provoking book challenges traditional financial narratives and exposes the psychological factors that can hinder our relationship with money. It explores how subconscious beliefs, emotional triggers, and societal pressures can lead to financial mismanagement. 'How Do You Hate Money?' provides practical tools and exercises to help readers identify their limiting beliefs, develop healthy money habits, and achieve financial freedom. It's a wake-up call for anyone who wants to transform their financial mindset and build a secure future.",
+        "totalPages": 304,
+        "rating": 4.8,
+        "category": "Personal Finance",
+        "tags": ["Financial", "Management", "Wealth"],
+        "publisher": "Mindful Money Press",
+        "yearOfPublishing": 2022
+      },
+      {
+        "id": 3,
+        "bookName": "Where the Wild Things Are",
+        "author": "Maurice Sendak",
+        "image": "https://i.ibb.co/Csppch4/OIP-1.jpg",
+        "review": "Max sails away to the land of the Wild Things in this imaginative and dreamlike story.  This classic tale explores childhood emotions and the power of a child's imagination.  With its striking illustrations and evocative language, 'Where the Wild Things Are' is a beloved read for children of all ages.",
+        "targetAgeRange": "Early Readers (5-8 years)",
+        "category": "Picture Book",
+        "tags": ["Imagination", "Adventure", "Monsters"],
+        "publisher": "HarperCollins",
+        "yearOfPublishing": 1963
+      },
+      {
+        "id": 4,
+        "bookName": "The Paper Bag Princess",
+        "author": "Robert Munsch",
+        "image": "https://i.ibb.co/51XY1DT/R.jpg",
+        "review": "This clever and humorous story challenges traditional gender roles.  Princess Winnifred takes charge and rescues Prince Ronald from a dragon in this empowering tale.  With its catchy rhymes and unexpected twists, 'The Paper Bag Princess' is a fun and thought-provoking read for young children.",
+        "targetAgeRange": "Early Readers (5-8 years)",
+        "category": "Picture Book",
+        "tags": ["Princesses", "Dragons", "Fairytales"],
+        "publisher": "Annick Press",
+        "yearOfPublishing": 1980
+      }
+]

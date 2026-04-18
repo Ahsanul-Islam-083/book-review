@@ -1,0 +1,80 @@
+[
+    {
+      "id": 1,
+      "bookName": "The Dating Playbook for Men",
+      "author": "Ethan Lane",
+      "image": "https://i.ibb.co/SwZbQws/pngwing-1.png",
+      "review": "This book delves into the complexities of modern dating for men, offering practical advice and strategies for navigating the often-confusing world of relationships. It goes beyond superficial pick-up lines and focuses on building genuine connections, effective communication, and developing emotional intelligence. Whether you're new to dating or looking to refine your approach, 'The Dating Playbook for Men' provides a comprehensive guide to attracting the right partner and fostering fulfilling relationships.",
+      "totalPages": 256,
+      "rating": 4.7,
+      "category": "Self-Help",
+      "tags": ["Dating", "Relationship"],
+      "publisher": "Stellar Publishing",
+      "yearOfPublishing": 2023
+    },
+    {
+      "id": 2,
+      "author": "Jane Doe",  
+      "bookName": "How Do You Hate Money?",
+      "image": "https://i.ibb.co/zHTXFzf/kindpng-7318921.png",
+      "review": "This thought-provoking book challenges traditional financial narratives and exposes the psychological factors that can hinder our relationship with money. It explores how subconscious beliefs, emotional triggers, and societal pressures can lead to financial mismanagement. 'How Do You Hate Money?' provides practical tools and exercises to help readers identify their limiting beliefs, develop healthy money habits, and achieve financial freedom. It's a wake-up call for anyone who wants to transform their financial mindset and build a secure future.",
+      "totalPages": 304,
+      "rating": 4.8,
+      "category": "Personal Finance",
+      "tags": ["Financial", "Management", "Wealth"],
+      "publisher": "Mindful Money Press",
+      "yearOfPublishing": 2022
+    },
+    {
+      "id": 3,
+      "author": "John Smith", 
+      "bookName": "Spine if Dragon",
+      "image": "https://i.ibb.co/whPTDry/kindpng-4945926-1.png",
+      "review": "Intrigue and suspense grip readers in 'Spine if Dragon,' a fantasy novel that weaves a tale of magic, forgotten powers, and a looming threat. The story follows a group of unlikely heroes who must band together to protect their world from a resurgent evil. With captivating world-building, well-developed characters, and a plot that keeps you guessing until the very end, 'Spine if Dragon' is a must-read for fans of epic fantasy adventures.",
+      "totalPages": 412,
+      "rating": 4.5,
+      "category": "Fantasy",
+      "tags": ["Adventure", "Magic", "Journey"],
+      "publisher": "Myth & Magic Books",
+      "yearOfPublishing": 2024
+    },
+    {
+      "id": 4,
+      "author": "Alice Jones", 
+      "bookName": "The Lost Art of Good Conversation",
+      "image": "https://i.ibb.co/k1LWTN3/kindpng-5624060-1.png",
+      "review": "In a world dominated by digital communication, 'The Lost Art of Good Conversation' reignites the importance of meaningful face-to-face interaction. This book explores the power of conversation in building relationships, fostering connection, and sparking creativity. It offers practical tips on active listening, effective communication techniques, and navigating different conversation styles. Whether you're looking to improve your social skills or simply want to have more fulfilling conversations, 'The Lost Art of Good Conversation' is a valuable resource for anyone who wants to connect with others on a deeper level.",
+      "totalPages": 192,
+      "rating": 4.2,
+      "category": "Communication",
+      "tags": ["Social", "Listening", "Rapport"],
+      "publisher": "Interpersonal Press",
+      "yearOfPublishing": 2021
+    },
+    {
+        "id": 5,
+        "bookName": "Annotated Texas Family Code",
+        "author": "State Bar of Texas Family Law Section",
+        "image": "https://i.ibb.co/wJZWjMx/kindpng-81724-1.png", 
+        "review": "This comprehensive legal reference provides in-depth analysis and annotations of the Texas Family Code. It's an essential resource for lawyers, judges, and legal professionals working in family law within the state of Texas. 'Annotated Texas Family Code' offers clear explanations of complex legal concepts, relevant case law citations, and practical guidance on applying the law to various family law matters. It includes topics such as marriage, divorce, child custody, child support, and domestic violence.",
+        "totalPages": 1280,  
+        "rating": 4.5,
+        "category": "Law",
+        "tags": ["Legal", "Divorce Law"],
+        "publisher": "Texas Legal Resources",
+        "yearOfPublishing": 2024 
+      },
+      {
+        "id": 6,
+        "bookName": "Loving Jesus More",
+        "author": "Sarah Evans",  
+        "image": "https://i.ibb.co/6FJSQ9C/kindpng-2193744-1.png",  
+        "review": "This inspirational book delves into the power of deepening your faith and strengthening your relationship with Jesus Christ. 'Loving Jesus More' offers a blend of scripture, personal anecdotes, and practical exercises to guide readers on a journey of spiritual growth. Whether you're a seasoned believer or new to the faith, this book provides encouragement and insights to help you cultivate a more meaningful connection with God. Explore themes of love, forgiveness, grace, and the transformative power of faith.",
+        "totalPages": 224,
+        "rating": 4.9,
+        "category": "Christian Living",
+        "tags": ["Faith", "Christianity", "Spiritual"],
+        "publisher": "Hopeful Heart Publishing",
+        "yearOfPublishing": 2023
+      }
+    ]
